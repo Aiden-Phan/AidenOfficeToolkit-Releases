@@ -1,0 +1,104 @@
+<div align="center">
+
+# Aiden Office Toolkit
+
+**Năm công cụ văn phòng và kỹ thuật trong một file nhỏ gọn cho Windows 10/11.**
+
+Khoảng 3 MB · Không cần cài thêm thư viện · File của bạn được xử lý ngay trên máy
+
+![Phiên bản](https://img.shields.io/github/v/release/Aiden-Phan/AidenOfficeToolkit-Releases?label=Phi%C3%AAn%20b%E1%BA%A3n&style=for-the-badge&color=2563eb)
+![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011%20(64--bit)-0078d4?style=for-the-badge)
+
+<a href="https://github.com/Aiden-Phan/AidenOfficeToolkit-Releases/releases/latest/download/AidenOfficeToolkit_Setup.exe"><img src="assets/download-setup.svg" height="80" alt="Tải bộ cài (AidenOfficeToolkit_Setup.exe)"></a>
+<a href="https://github.com/Aiden-Phan/AidenOfficeToolkit-Releases/releases/latest/download/AidenOfficeToolkit_Portable.exe"><img src="assets/download-portable.svg" height="80" alt="Tải bản portable (AidenOfficeToolkit_Portable.exe)"></a>
+
+</div>
+
+---
+
+## Tổng quan
+
+| | |
+|---|---|
+| **Fix Image** | Căn hình vào ô bảng trong file Excel, Word, PowerPoint đang mở |
+| **QR Code** | Tạo mã QR từ link, chèn logo, ghi chữ bên dưới |
+| **Rebar Cut** | Tối ưu cắt thép, vẽ sơ đồ cắt, xuất Excel |
+| **PDF Tools** | Xoay, gộp, nén, tách trang, khóa, mở khóa, OCR nhiều file cùng lúc |
+| **Pomodoro** | Đồng hồ tập trung và nghỉ |
+
+## Fix Image: căn hình vào ô bảng
+
+Mở file Excel, Word hoặc PowerPoint, chọn cách đặt hình rồi bấm **Căn hình**. Mỗi hình được đặt gọn vào ô bảng của nó.
+
+- **Vừa khung**: giữ tỷ lệ, thấy trọn hình.
+- **Đầy khung**: giữ tỷ lệ, lấp kín ô, cắt phần thừa.
+- **Kéo giãn**: khít đúng kích thước ô.
+- **Khôi phục** đưa hình về kích thước gốc, kể cả sau khi đã lưu và mở lại file.
+
+Ứng dụng ghi kích thước gốc vào Alt Text của hình, thay cho Alt Text cũ.
+
+![Fix Image](images/fix-image.png)
+
+## PDF Tools: xử lý nhiều file cùng lúc
+
+Kéo thả file PDF vào cửa sổ rồi chọn việc cần làm. File gốc luôn được giữ nguyên, kết quả ghi ra file mới.
+
+| Công cụ | Việc |
+|---|---|
+| **Xoay / Gộp** | Xoay trang 90°, 180°, 270°; gộp nhiều file thành một |
+| **Nén** | Giảm dung lượng hình ảnh trong file |
+| **Tách trang** | Tách từng trang hoặc lấy các trang cần dùng |
+| **Khóa** | Đặt mật khẩu mở file |
+| **Mở khóa** | Bỏ mật khẩu của file khi bạn biết mật khẩu |
+| **OCR** | Nhận dạng chữ trong bản scan để tìm kiếm và sao chép được |
+
+![PDF Tools](images/pdf-tools.png)
+
+Nén chỉ giảm hình ảnh, nên file toàn chữ hoặc nét vẽ CAD hầu như không nhỏ hơn. Để OCR đọc đúng tiếng Việt có dấu, cài thêm [Tesseract](https://github.com/UB-Mannheim/tesseract/wiki) kèm ngôn ngữ Vietnamese; ứng dụng tự nhận ra.
+
+## Rebar Cut: tối ưu cắt thép
+
+Nhập chiều dài cây thép và danh sách thanh cần cắt. Ứng dụng tính cách cắt ít hao hụt, vẽ sơ đồ từng kiểu cắt và xuất ra Excel.
+
+![Rebar Cut](images/rebar-cut.png)
+
+## QR Code
+
+Dán link là có mã ngay. Chèn logo vào giữa, ghi chữ bên dưới rồi lưu PNG.
+
+![QR Code](images/qr-code.png)
+
+## Pomodoro
+
+Đặt thời gian tập trung, nghỉ ngắn, nghỉ dài; ứng dụng báo khi hết giờ.
+
+![Pomodoro](images/pomodoro.png)
+
+## Tải về và cài đặt
+
+Bấm nút tải ở đầu trang, hoặc vào **[bản mới nhất](../../releases/latest)** và chọn một trong hai file:
+
+| File | Dành cho |
+|---|---|
+| **`AidenOfficeToolkit_Setup.exe`** | Bộ cài, khuyên dùng. Không cần quyền quản trị, có lối tắt Start menu và Desktop. |
+| **`AidenOfficeToolkit_Portable.exe`** | Chạy ngay, không cần cài, mang theo trong USB. |
+
+**Yêu cầu:** Windows 10 hoặc 11, 64-bit. Fix Image cần Microsoft Office trên máy.
+
+Lần đầu mở, Windows SmartScreen có thể hiện "Windows protected your PC": bấm **More info → Run anyway**.
+
+## Cập nhật
+
+Khi mở, ứng dụng kiểm tra xem có bản mới không và báo ở góc dưới bên phải. Bấm vào đó để xem có gì mới và cập nhật; ứng dụng tự tải, cài rồi mở lại. Mỗi bản phát hành đều được tác giả ký số (file `.aiden-seal`), và ứng dụng chỉ cài bản có chữ ký hợp lệ.
+
+Xem những gì mới trong từng bản tại trang **[Releases](../../releases)**.
+
+## Ủng hộ tác giả
+
+Aiden Office Toolkit miễn phí. Nếu phần mềm giúp ích cho bạn, có thể ủng hộ qua **MoMo: 0386357797** (Phan Văn Anh Nhật). Cảm ơn bạn rất nhiều!
+
+## Liên hệ
+
+Phan Văn Anh Nhật (Central) · Zalo / điện thoại **0386357797**: góp ý, báo lỗi, đề xuất tính năng.
+
+<sub>Kho này chỉ chứa các bản phát hành của Aiden Office Toolkit.</sub>
