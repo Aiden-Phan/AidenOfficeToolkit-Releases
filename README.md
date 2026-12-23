@@ -20,10 +20,10 @@ Khoảng 3 MB · Không cần cài thêm thư viện · File của bạn đượ
 
 | | |
 |---|---|
-| **Fix Image** | Căn hình vào ô bảng trong file Excel, Word, PowerPoint đang mở |
-| **QR Code** | Tạo mã QR từ link, chèn logo, ghi chữ bên dưới |
-| **Rebar Cut** | Tối ưu cắt thép, vẽ sơ đồ cắt, xuất Excel |
-| **PDF Tools** | Xoay, gộp, nén, tách trang, khóa, mở khóa, OCR nhiều file cùng lúc |
+| **Fix Image** | Căn hình và chèn ảnh hàng loạt vào ô bảng trong file Excel, Word, PowerPoint đang mở |
+| **QR Code** | Tạo mã QR có logo và chữ bên dưới, từng mã hoặc hàng loạt từ Excel |
+| **Rebar Cut** | Tối ưu cắt thép nhiều đường kính, dùng thép thừa trước, xuất Excel |
+| **PDF Tools** | Xoay, gộp, nén, tách trang, đóng dấu, đánh số trang, khóa, mở khóa, OCR, chuyển PDF ↔ ảnh |
 | **Pomodoro** | Đồng hồ tập trung và nghỉ |
 
 ## Fix Image: căn hình vào ô bảng
@@ -37,6 +37,8 @@ Mở file Excel, Word hoặc PowerPoint, chọn cách đặt hình rồi bấm *
 
 Ứng dụng ghi kích thước gốc vào Alt Text của hình, thay cho Alt Text cũ.
 
+**Chèn ảnh mới:** chọn ảnh hoặc cả thư mục, chọn ô trong file đang mở rồi bấm **Chèn ảnh**. Ảnh lần lượt vào các ô trống theo thứ tự tên file, tự xoay đúng chiều, thu nhỏ cho nhẹ file và ghi tên ảnh vào ô bên dưới.
+
 ![Fix Image](images/fix-image.png)
 
 ## PDF Tools: xử lý nhiều file cùng lúc
@@ -48,23 +50,26 @@ Kéo thả file PDF vào cửa sổ rồi chọn việc cần làm. File gốc l
 | **Xoay / Gộp** | Xoay trang 90°, 180°, 270°; gộp nhiều file thành một |
 | **Nén** | Giảm dung lượng hình ảnh trong file |
 | **Tách trang** | Tách từng trang hoặc lấy các trang cần dùng |
+| **Đóng dấu** | Đóng chữ (BẢN NHÁP, ĐÃ PHÁT HÀNH...) hoặc logo, đánh số trang, cho nhiều file |
 | **Khóa** | Đặt mật khẩu mở file |
 | **Mở khóa** | Bỏ mật khẩu của file khi bạn biết mật khẩu |
 | **OCR** | Nhận dạng chữ trong bản scan để tìm kiếm và sao chép được |
+| **PDF → Ảnh** | Xuất mỗi trang thành file PNG hoặc JPG |
+| **Ảnh → PDF** | Ghép ảnh thành một file PDF, 1, 2 hoặc 4 ảnh mỗi trang A4 |
 
 ![PDF Tools](images/pdf-tools.png)
 
-Nén chỉ giảm hình ảnh, nên file toàn chữ hoặc nét vẽ CAD hầu như không nhỏ hơn. Để OCR đọc đúng tiếng Việt có dấu, cài thêm [Tesseract](https://github.com/UB-Mannheim/tesseract/wiki) kèm ngôn ngữ Vietnamese; ứng dụng tự nhận ra.
+Nén chỉ giảm hình ảnh, nên file toàn chữ hoặc nét vẽ CAD hầu như không nhỏ hơn. Để OCR đọc đúng tiếng Việt có dấu, bấm **Cài bộ đọc tiếng Việt** trong mục OCR: ứng dụng tự tải và cài phần mềm miễn phí Tesseract.
 
 ## Rebar Cut: tối ưu cắt thép
 
-Nhập chiều dài cây thép và danh sách thanh cần cắt. Ứng dụng tính cách cắt ít hao hụt, vẽ sơ đồ từng kiểu cắt và xuất ra Excel.
+Nhập danh sách thanh cần cắt hoặc dán thẳng từ Excel, nhiều đường kính cùng lúc. Ứng dụng tính cách cắt ít hao hụt cho từng đường kính, dùng thép thừa trong kho trước, vẽ sơ đồ từng kiểu cắt và xuất ra một file Excel có tổng khối lượng.
 
 ![Rebar Cut](images/rebar-cut.png)
 
 ## QR Code
 
-Dán link là có mã ngay. Chèn logo vào giữa, ghi chữ bên dưới rồi lưu PNG.
+Dán link là có mã ngay. Chèn logo vào giữa, ghi chữ bên dưới rồi lưu PNG. Cần nhiều mã thì copy các dòng trong Excel và dán vào: mỗi dòng thành một file PNG, kèm PDF in nhãn khổ A4.
 
 ![QR Code](images/qr-code.png)
 
