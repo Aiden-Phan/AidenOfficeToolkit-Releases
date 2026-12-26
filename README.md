@@ -2,7 +2,7 @@
 
 # Aiden Office Toolkit
 
-**Năm công cụ văn phòng và kỹ thuật trong một file nhỏ gọn cho Windows 10/11.**
+**Bộ công cụ văn phòng và kỹ thuật trong một file nhỏ gọn cho Windows 10/11.**
 
 Khoảng 3 MB · Không cần cài thêm thư viện · File của bạn được xử lý ngay trên máy
 
@@ -25,6 +25,7 @@ Khoảng 3 MB · Không cần cài thêm thư viện · File của bạn đượ
 | **Rebar Cut** | Tối ưu cắt thép nhiều đường kính, dùng thép thừa trước, xuất Excel |
 | **PDF Tools** | Xoay, gộp, nén, tách trang, đóng dấu, đánh số trang, khóa, mở khóa, OCR, chuyển PDF ↔ ảnh |
 | **Pomodoro** | Đồng hồ tập trung và nghỉ |
+| **Tết** | Đếm ngược tới Tết Nguyên Đán, ngày âm lịch, các ngày lễ sắp tới |
 
 ## Fix Image: căn hình vào ô bảng
 
@@ -78,6 +79,12 @@ Dán link là có mã ngay. Chèn logo vào giữa, ghi chữ bên dưới rồi
 Đặt thời gian tập trung, nghỉ ngắn, nghỉ dài; ứng dụng báo khi hết giờ.
 
 ![Pomodoro](images/pomodoro.png)
+
+## Tết: đếm ngược tới Tết Nguyên Đán
+
+Xem còn bao nhiêu ngày, giờ, phút, giây nữa đến Tết, hôm nay là ngày mấy âm lịch và các ngày lễ sắp tới. Không cần mạng, tự chuyển sang năm sau. Có tám nền 3D để đổi cho đỡ chán: gia đình sum họp, gói bánh chưng, chợ hoa xuân, vịnh Hạ Long...
+
+![Tết](images/tet.png)
 
 ## Tải về và cài đặt
 
